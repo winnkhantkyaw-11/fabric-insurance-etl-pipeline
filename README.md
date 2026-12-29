@@ -1,2 +1,4 @@
-# fabric-insurance-etl-pipeline
-End-to-end Insurance ETL pipeline in Microsoft Fabric using PySpark, Delta Lake, PII masking, and data quality quarantine.
+### Pipeline Screenshots
+![Orchestrated Pipeline Run](screenshots/01_pipeline_succeeded.png)
+![ETL Extraction Output](screenshots/02_etl_extraction_output.png)
+![Gold Summary and Audit Log](screenshots/03_gold_and_audit.png)
